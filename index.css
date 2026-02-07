@@ -1,0 +1,23 @@
+.logo{
+    text-align: left;
+    padding=20px;
+
+}
+.id{
+    display: flex;
+    text-align: center;
+    position: relative;
+    top: -40px;
+    left:450px;
+    gap: 20px;
+}
+.id,a{
+    text-decoration: none;
+    color: black;   
+}
+.child,h1,p{
+    position:relative;
+    top:-100px;
+    left:30px;
+    color:black
+}
